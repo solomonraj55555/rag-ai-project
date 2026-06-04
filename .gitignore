@@ -1,0 +1,18 @@
+# Virtual environments
+venv/
+.venv/
+.venv-1/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated files
+*.pkl
+*.index
+
+# VS Code
+.vscode/
+
+# Pytest
+.pytest_cache/

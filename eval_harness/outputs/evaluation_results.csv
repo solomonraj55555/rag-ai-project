@@ -1,0 +1,2401 @@
+id,question,reference,model,strategy,response,rouge_l,bleu,llm_judge
+1,What is the capital of France?,Paris,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is the capital of France?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+2,What is 2+2?,4,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is 2+2?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+3,Who wrote Romeo and Juliet?,William Shakespeare,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: Who wrote Romeo and Juliet?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+4,What is the largest ocean on Earth?,Pacific Ocean,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is the largest ocean on Earth?
+
+Answer:'. This is a simulated response.",0.08,0.008282282660969604,0.0
+5,What is the chemical symbol for gold?,Au,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is the chemical symbol for gold?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+6,Who painted the Mona Lisa?,Leonardo da Vinci,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: Who painted the Mona Lisa?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+7,What is the tallest mountain in the world?,Mount Everest,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is the tallest mountain in the world?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+8,What year did World War II end?,1945,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What year did World War II end?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+9,What is the square root of 144?,12,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is the square root of 144?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+10,Who invented the telephone?,Alexander Graham Bell,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: Who invented the telephone?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+11,What is the capital of Japan?,Tokyo,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is the capital of Japan?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+12,What is the freezing point of water?,0,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is the freezing point of water?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+13,Who wrote the Harry Potter books?,J.K. Rowling,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: Who wrote the Harry Potter books?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+14,What is the largest planet in our solar system?,Jupiter,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is the largest planet in our solar system?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+15,What is the hardest natural substance?,Diamond,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is the hardest natural substance?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+16,Who painted the Sistine Chapel ceiling?,Michelangelo,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: Who painted the Sistine Chapel ceiling?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+17,What is the capital of Italy?,Rome,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is the capital of Italy?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+18,Who discovered penicillin?,Alexander Fleming,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: Who discovered penicillin?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+19,What is the longest river in the world?,Nile,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is the longest river in the world?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+20,What is the fastest land animal?,Cheetah,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is the fastest land animal?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+21,Who wrote The Great Gatsby?,F. Scott Fitzgerald,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: Who wrote The Great Gatsby?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+22,What is the capital of Brazil?,Brasilia,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is the capital of Brazil?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+23,What is the chemical symbol for oxygen?,O,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is the chemical symbol for oxygen?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+24,Who painted Starry Night?,Vincent van Gogh,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: Who painted Starry Night?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+25,What is the smallest continent?,Australia,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is the smallest continent?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+26,Who wrote Pride and Prejudice?,Jane Austen,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: Who wrote Pride and Prejudice?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+27,What is the capital of India?,New Delhi,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is the capital of India?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+28,What is the hottest planet in our solar system?,Venus,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is the hottest planet in our solar system?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+29,Who painted The Persistence of Memory?,Salvador Dali,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: Who painted The Persistence of Memory?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+30,What is the main ingredient in guacamole?,Avocado,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is the main ingredient in guacamole?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+31,Who wrote The Odyssey?,Homer,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: Who wrote The Odyssey?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+32,What is the capital of Egypt?,Cairo,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is the capital of Egypt?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+33,What is the largest desert on Earth?,Antarctic Desert,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is the largest desert on Earth?
+
+Answer:'. This is a simulated response.",0.08,0.008282282660969604,0.0
+34,Who painted The Scream?,Edvard Munch,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: Who painted The Scream?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+35,What is the largest country by area?,Russia,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is the largest country by area?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+36,Who wrote Moby Dick?,Herman Melville,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: Who wrote Moby Dick?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+37,What is the capital of Australia?,Canberra,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is the capital of Australia?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+38,What is the currency of Japan?,Yen,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is the currency of Japan?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+39,Who painted Water Lilies?,Claude Monet,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: Who painted Water Lilies?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+40,What is the capital of Germany?,Berlin,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is the capital of Germany?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+41,Who wrote 1984?,George Orwell,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: Who wrote 1984?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+42,What is the tallest animal?,Giraffe,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is the tallest animal?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+43,What is the capital of Spain?,Madrid,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is the capital of Spain?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+44,Who painted The Last Supper?,Leonardo da Vinci,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: Who painted The Last Supper?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+45,What is the smallest country in the world?,Vatican City,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is the smallest country in the world?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+46,Who wrote The Catcher in the Rye?,J.D. Salinger,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: Who wrote The Catcher in the Rye?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+47,What is the capital of Canada?,Ottawa,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is the capital of Canada?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+48,What is the heaviest land animal?,Elephant,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is the heaviest land animal?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+49,Who painted Guernica?,Pablo Picasso,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: Who painted Guernica?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+50,What is the capital of China?,Beijing,gpt-3.5-turbo,zero_shot,"[MOCK OPENAI] You said: 'Answer the following question concisely:
+
+Question: What is the capital of China?
+
+Answer:'. This is a simulated response.",0.0,0.0,0.0
+1,What is the capital of France?,Paris,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the capital of France?
+A:'. This is a simulated response.",0.0,0.0,0.0
+2,What is 2+2?,4,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is 2+2?
+A:'. This is a simulated response.",0.0,0.0,0.0
+3,Who wrote Romeo and Juliet?,William Shakespeare,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who wrote Romeo and Juliet?
+A:'. This is a simulated response.",0.08695652173913045,0.00885154189240778,0.0
+4,What is the largest ocean on Earth?,Pacific Ocean,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the largest ocean on Earth?
+A:'. This is a simulated response.",0.041666666666666664,0.003997395604823099,0.0
+5,What is the chemical symbol for gold?,Au,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the chemical symbol for gold?
+A:'. This is a simulated response.",0.0,0.0,0.0
+6,Who painted the Mona Lisa?,Leonardo da Vinci,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who painted the Mona Lisa?
+A:'. This is a simulated response.",0.0,0.0,0.0
+7,What is the tallest mountain in the world?,Mount Everest,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the tallest mountain in the world?
+A:'. This is a simulated response.",0.0,0.0,0.0
+8,What year did World War II end?,1945,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What year did World War II end?
+A:'. This is a simulated response.",0.0,0.0,0.0
+9,What is the square root of 144?,12,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the square root of 144?
+A:'. This is a simulated response.",0.0,0.0,0.0
+10,Who invented the telephone?,Alexander Graham Bell,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who invented the telephone?
+A:'. This is a simulated response.",0.0,0.0,0.0
+11,What is the capital of Japan?,Tokyo,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the capital of Japan?
+A:'. This is a simulated response.",0.04347826086956522,0.004089349842971759,0.0
+12,What is the freezing point of water?,0,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the freezing point of water?
+A:'. This is a simulated response.",0.0,0.0,0.0
+13,Who wrote the Harry Potter books?,J.K. Rowling,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who wrote the Harry Potter books?
+A:'. This is a simulated response.",0.0,0.0,0.0
+14,What is the largest planet in our solar system?,Jupiter,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the largest planet in our solar system?
+A:'. This is a simulated response.",0.0,0.0,0.0
+15,What is the hardest natural substance?,Diamond,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the hardest natural substance?
+A:'. This is a simulated response.",0.0,0.0,0.0
+16,Who painted the Sistine Chapel ceiling?,Michelangelo,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who painted the Sistine Chapel ceiling?
+A:'. This is a simulated response.",0.0,0.0,0.0
+17,What is the capital of Italy?,Rome,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the capital of Italy?
+A:'. This is a simulated response.",0.0,0.0,0.0
+18,Who discovered penicillin?,Alexander Fleming,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who discovered penicillin?
+A:'. This is a simulated response.",0.0,0.0,0.0
+19,What is the longest river in the world?,Nile,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the longest river in the world?
+A:'. This is a simulated response.",0.0,0.0,0.0
+20,What is the fastest land animal?,Cheetah,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the fastest land animal?
+A:'. This is a simulated response.",0.0,0.0,0.0
+21,Who wrote The Great Gatsby?,F. Scott Fitzgerald,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who wrote The Great Gatsby?
+A:'. This is a simulated response.",0.0,0.0,0.0
+22,What is the capital of Brazil?,Brasilia,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the capital of Brazil?
+A:'. This is a simulated response.",0.0,0.0,0.0
+23,What is the chemical symbol for oxygen?,O,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the chemical symbol for oxygen?
+A:'. This is a simulated response.",0.0,0.0,0.0
+24,Who painted Starry Night?,Vincent van Gogh,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who painted Starry Night?
+A:'. This is a simulated response.",0.0,0.0,0.0
+25,What is the smallest continent?,Australia,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the smallest continent?
+A:'. This is a simulated response.",0.0,0.0,0.0
+26,Who wrote Pride and Prejudice?,Jane Austen,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who wrote Pride and Prejudice?
+A:'. This is a simulated response.",0.0,0.0,0.0
+27,What is the capital of India?,New Delhi,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the capital of India?
+A:'. This is a simulated response.",0.0,0.0,0.0
+28,What is the hottest planet in our solar system?,Venus,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the hottest planet in our solar system?
+A:'. This is a simulated response.",0.0,0.0,0.0
+29,Who painted The Persistence of Memory?,Salvador Dali,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who painted The Persistence of Memory?
+A:'. This is a simulated response.",0.0,0.0,0.0
+30,What is the main ingredient in guacamole?,Avocado,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the main ingredient in guacamole?
+A:'. This is a simulated response.",0.0,0.0,0.0
+31,Who wrote The Odyssey?,Homer,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who wrote The Odyssey?
+A:'. This is a simulated response.",0.0,0.0,0.0
+32,What is the capital of Egypt?,Cairo,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the capital of Egypt?
+A:'. This is a simulated response.",0.0,0.0,0.0
+33,What is the largest desert on Earth?,Antarctic Desert,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the largest desert on Earth?
+A:'. This is a simulated response.",0.041666666666666664,0.003997395604823099,0.0
+34,Who painted The Scream?,Edvard Munch,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who painted The Scream?
+A:'. This is a simulated response.",0.0,0.0,0.0
+35,What is the largest country by area?,Russia,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the largest country by area?
+A:'. This is a simulated response.",0.0,0.0,0.0
+36,Who wrote Moby Dick?,Herman Melville,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who wrote Moby Dick?
+A:'. This is a simulated response.",0.0,0.0,0.0
+37,What is the capital of Australia?,Canberra,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the capital of Australia?
+A:'. This is a simulated response.",0.0,0.0,0.0
+38,What is the currency of Japan?,Yen,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the currency of Japan?
+A:'. This is a simulated response.",0.0,0.0,0.0
+39,Who painted Water Lilies?,Claude Monet,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who painted Water Lilies?
+A:'. This is a simulated response.",0.0,0.0,0.0
+40,What is the capital of Germany?,Berlin,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the capital of Germany?
+A:'. This is a simulated response.",0.0,0.0,0.0
+41,Who wrote 1984?,George Orwell,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who wrote 1984?
+A:'. This is a simulated response.",0.0,0.0,0.0
+42,What is the tallest animal?,Giraffe,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the tallest animal?
+A:'. This is a simulated response.",0.0,0.0,0.0
+43,What is the capital of Spain?,Madrid,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the capital of Spain?
+A:'. This is a simulated response.",0.0,0.0,0.0
+44,Who painted The Last Supper?,Leonardo da Vinci,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who painted The Last Supper?
+A:'. This is a simulated response.",0.0,0.0,0.0
+45,What is the smallest country in the world?,Vatican City,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the smallest country in the world?
+A:'. This is a simulated response.",0.0,0.0,0.0
+46,Who wrote The Catcher in the Rye?,J.D. Salinger,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who wrote The Catcher in the Rye?
+A:'. This is a simulated response.",0.0,0.0,0.0
+47,What is the capital of Canada?,Ottawa,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the capital of Canada?
+A:'. This is a simulated response.",0.0,0.0,0.0
+48,What is the heaviest land animal?,Elephant,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the heaviest land animal?
+A:'. This is a simulated response.",0.0,0.0,0.0
+49,Who painted Guernica?,Pablo Picasso,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who painted Guernica?
+A:'. This is a simulated response.",0.0,0.0,0.0
+50,What is the capital of China?,Beijing,gpt-3.5-turbo,few_shot,"[MOCK OPENAI] You said: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the capital of China?
+A:'. This is a simulated response.",0.0,0.0,0.0
+1,What is the capital of France?,Paris,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the capital of France?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+2,What is 2+2?,4,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is 2+2?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+3,Who wrote Romeo and Juliet?,William Shakespeare,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who wrote Romeo and Juliet?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+4,What is the largest ocean on Earth?,Pacific Ocean,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the largest ocean on Earth?
+
+Let me think step by step:'. This is a simulated response.",0.05,0.0048742862874500996,0.0
+5,What is the chemical symbol for gold?,Au,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the chemical symbol for gold?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+6,Who painted the Mona Lisa?,Leonardo da Vinci,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who painted the Mona Lisa?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+7,What is the tallest mountain in the world?,Mount Everest,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the tallest mountain in the world?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+8,What year did World War II end?,1945,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What year did World War II end?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+9,What is the square root of 144?,12,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the square root of 144?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+10,Who invented the telephone?,Alexander Graham Bell,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who invented the telephone?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+11,What is the capital of Japan?,Tokyo,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the capital of Japan?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+12,What is the freezing point of water?,0,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the freezing point of water?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+13,Who wrote the Harry Potter books?,J.K. Rowling,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who wrote the Harry Potter books?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+14,What is the largest planet in our solar system?,Jupiter,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the largest planet in our solar system?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+15,What is the hardest natural substance?,Diamond,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the hardest natural substance?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+16,Who painted the Sistine Chapel ceiling?,Michelangelo,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who painted the Sistine Chapel ceiling?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+17,What is the capital of Italy?,Rome,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the capital of Italy?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+18,Who discovered penicillin?,Alexander Fleming,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who discovered penicillin?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+19,What is the longest river in the world?,Nile,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the longest river in the world?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+20,What is the fastest land animal?,Cheetah,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the fastest land animal?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+21,Who wrote The Great Gatsby?,F. Scott Fitzgerald,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who wrote The Great Gatsby?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+22,What is the capital of Brazil?,Brasilia,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the capital of Brazil?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+23,What is the chemical symbol for oxygen?,O,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the chemical symbol for oxygen?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+24,Who painted Starry Night?,Vincent van Gogh,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who painted Starry Night?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+25,What is the smallest continent?,Australia,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the smallest continent?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+26,Who wrote Pride and Prejudice?,Jane Austen,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who wrote Pride and Prejudice?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+27,What is the capital of India?,New Delhi,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the capital of India?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+28,What is the hottest planet in our solar system?,Venus,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the hottest planet in our solar system?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+29,Who painted The Persistence of Memory?,Salvador Dali,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who painted The Persistence of Memory?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+30,What is the main ingredient in guacamole?,Avocado,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the main ingredient in guacamole?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+31,Who wrote The Odyssey?,Homer,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who wrote The Odyssey?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+32,What is the capital of Egypt?,Cairo,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the capital of Egypt?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+33,What is the largest desert on Earth?,Antarctic Desert,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the largest desert on Earth?
+
+Let me think step by step:'. This is a simulated response.",0.05,0.0048742862874500996,0.0
+34,Who painted The Scream?,Edvard Munch,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who painted The Scream?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+35,What is the largest country by area?,Russia,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the largest country by area?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+36,Who wrote Moby Dick?,Herman Melville,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who wrote Moby Dick?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+37,What is the capital of Australia?,Canberra,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the capital of Australia?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+38,What is the currency of Japan?,Yen,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the currency of Japan?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+39,Who painted Water Lilies?,Claude Monet,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who painted Water Lilies?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+40,What is the capital of Germany?,Berlin,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the capital of Germany?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+41,Who wrote 1984?,George Orwell,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who wrote 1984?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+42,What is the tallest animal?,Giraffe,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the tallest animal?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+43,What is the capital of Spain?,Madrid,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the capital of Spain?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+44,Who painted The Last Supper?,Leonardo da Vinci,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who painted The Last Supper?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+45,What is the smallest country in the world?,Vatican City,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the smallest country in the world?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+46,Who wrote The Catcher in the Rye?,J.D. Salinger,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who wrote The Catcher in the Rye?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+47,What is the capital of Canada?,Ottawa,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the capital of Canada?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+48,What is the heaviest land animal?,Elephant,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the heaviest land animal?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+49,Who painted Guernica?,Pablo Picasso,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who painted Guernica?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+50,What is the capital of China?,Beijing,gpt-3.5-turbo,chain_of_thought,"[MOCK OPENAI] You said: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the capital of China?
+
+Let me think step by step:'. This is a simulated response.",0.0,0.0,0.0
+1,What is the capital of France?,Paris,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,0.0
+2,What is 2+2?,4,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,0.0
+3,Who wrote Romeo and Juliet?,William Shakespeare,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,4.921368691550867
+4,What is the largest ocean on Earth?,Pacific Ocean,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,2.209674751324357
+5,What is the chemical symbol for gold?,Au,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,0.0
+6,Who painted the Mona Lisa?,Leonardo da Vinci,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,4.248816425375942
+7,What is the tallest mountain in the world?,Mount Everest,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,2.575040325580988
+8,What year did World War II end?,1945,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,0.0
+9,What is the square root of 144?,12,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,0.0
+10,Who invented the telephone?,Alexander Graham Bell,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,6.789766030557053
+11,What is the capital of Japan?,Tokyo,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,0.0
+12,What is the freezing point of water?,0,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,0.0
+13,Who wrote the Harry Potter books?,J.K. Rowling,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,1.6003927548551224
+14,What is the largest planet in our solar system?,Jupiter,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,0.0
+15,What is the hardest natural substance?,Diamond,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,0.0
+16,Who painted the Sistine Chapel ceiling?,Michelangelo,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,2.003938324511809
+17,What is the capital of Italy?,Rome,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,0.0
+18,Who discovered penicillin?,Alexander Fleming,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,4.13774290315265
+19,What is the longest river in the world?,Nile,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,0.0
+20,What is the fastest land animal?,Cheetah,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,0.0
+21,Who wrote The Great Gatsby?,F. Scott Fitzgerald,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,5.9867076710529865
+22,What is the capital of Brazil?,Brasilia,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,0.0
+23,What is the chemical symbol for oxygen?,O,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,0.0
+24,Who painted Starry Night?,Vincent van Gogh,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,3.702991550395876
+25,What is the smallest continent?,Australia,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,0.0
+26,Who wrote Pride and Prejudice?,Jane Austen,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,0.0
+27,What is the capital of India?,New Delhi,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,0.0
+28,What is the hottest planet in our solar system?,Venus,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,0.0
+29,Who painted The Persistence of Memory?,Salvador Dali,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,3.1042292082426997
+30,What is the main ingredient in guacamole?,Avocado,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,0.0
+31,Who wrote The Odyssey?,Homer,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,0.0
+32,What is the capital of Egypt?,Cairo,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,0.0
+33,What is the largest desert on Earth?,Antarctic Desert,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,5.099387236557126
+34,Who painted The Scream?,Edvard Munch,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,2.088012040095295
+35,What is the largest country by area?,Russia,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,0.0
+36,Who wrote Moby Dick?,Herman Melville,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,3.986634758735025
+37,What is the capital of Australia?,Canberra,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,0.0
+38,What is the currency of Japan?,Yen,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,0.0
+39,Who painted Water Lilies?,Claude Monet,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,1.392634490045346
+40,What is the capital of Germany?,Berlin,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,0.0
+41,Who wrote 1984?,George Orwell,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,1.4169747663810293
+42,What is the tallest animal?,Giraffe,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,0.0
+43,What is the capital of Spain?,Madrid,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,0.0
+44,Who painted The Last Supper?,Leonardo da Vinci,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,5.030908796899477
+45,What is the smallest country in the world?,Vatican City,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,1.0113929154307344
+46,Who wrote The Catcher in the Rye?,J.D. Salinger,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,1.9291883799945526
+47,What is the capital of Canada?,Ottawa,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,0.0
+48,What is the heaviest land animal?,Elephant,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,0.0
+49,Who painted Guernica?,Pablo Picasso,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,3.0049420792994654
+50,What is the capital of China?,Beijing,gpt-3.5-turbo,self_consistency,the following question step by step,0.0,0.0,0.0
+1,What is the capital of France?,Paris,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is the capital of France?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+2,What is 2+2?,4,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is 2+2?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+3,Who wrote Romeo and Juliet?,William Shakespeare,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: Who wrote Romeo and Juliet?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+4,What is the largest ocean on Earth?,Pacific Ocean,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is the largest ocean on Earth?
+
+Answer:'. Mock response complete.",0.08695652173913042,0.009134423666564471,0.0
+5,What is the chemical symbol for gold?,Au,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is the chemical symbol for gold?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+6,Who painted the Mona Lisa?,Leonardo da Vinci,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: Who painted the Mona Lisa?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+7,What is the tallest mountain in the world?,Mount Everest,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is the tallest mountain in the world?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+8,What year did World War II end?,1945,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What year did World War II end?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+9,What is the square root of 144?,12,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is the square root of 144?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+10,Who invented the telephone?,Alexander Graham Bell,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: Who invented the telephone?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+11,What is the capital of Japan?,Tokyo,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is the capital of Japan?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+12,What is the freezing point of water?,0,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is the freezing point of water?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+13,Who wrote the Harry Potter books?,J.K. Rowling,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: Who wrote the Harry Potter books?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+14,What is the largest planet in our solar system?,Jupiter,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is the largest planet in our solar system?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+15,What is the hardest natural substance?,Diamond,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is the hardest natural substance?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+16,Who painted the Sistine Chapel ceiling?,Michelangelo,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: Who painted the Sistine Chapel ceiling?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+17,What is the capital of Italy?,Rome,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is the capital of Italy?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+18,Who discovered penicillin?,Alexander Fleming,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: Who discovered penicillin?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+19,What is the longest river in the world?,Nile,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is the longest river in the world?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+20,What is the fastest land animal?,Cheetah,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is the fastest land animal?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+21,Who wrote The Great Gatsby?,F. Scott Fitzgerald,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: Who wrote The Great Gatsby?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+22,What is the capital of Brazil?,Brasilia,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is the capital of Brazil?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+23,What is the chemical symbol for oxygen?,O,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is the chemical symbol for oxygen?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+24,Who painted Starry Night?,Vincent van Gogh,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: Who painted Starry Night?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+25,What is the smallest continent?,Australia,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is the smallest continent?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+26,Who wrote Pride and Prejudice?,Jane Austen,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: Who wrote Pride and Prejudice?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+27,What is the capital of India?,New Delhi,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is the capital of India?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+28,What is the hottest planet in our solar system?,Venus,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is the hottest planet in our solar system?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+29,Who painted The Persistence of Memory?,Salvador Dali,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: Who painted The Persistence of Memory?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+30,What is the main ingredient in guacamole?,Avocado,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is the main ingredient in guacamole?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+31,Who wrote The Odyssey?,Homer,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: Who wrote The Odyssey?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+32,What is the capital of Egypt?,Cairo,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is the capital of Egypt?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+33,What is the largest desert on Earth?,Antarctic Desert,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is the largest desert on Earth?
+
+Answer:'. Mock response complete.",0.08695652173913042,0.009134423666564471,0.0
+34,Who painted The Scream?,Edvard Munch,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: Who painted The Scream?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+35,What is the largest country by area?,Russia,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is the largest country by area?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+36,Who wrote Moby Dick?,Herman Melville,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: Who wrote Moby Dick?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+37,What is the capital of Australia?,Canberra,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is the capital of Australia?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+38,What is the currency of Japan?,Yen,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is the currency of Japan?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+39,Who painted Water Lilies?,Claude Monet,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: Who painted Water Lilies?
+
+Answer:'. Mock response complete.",0.09999999999999999,0.010802314890908065,0.0
+40,What is the capital of Germany?,Berlin,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is the capital of Germany?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+41,Who wrote 1984?,George Orwell,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: Who wrote 1984?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+42,What is the tallest animal?,Giraffe,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is the tallest animal?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+43,What is the capital of Spain?,Madrid,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is the capital of Spain?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+44,Who painted The Last Supper?,Leonardo da Vinci,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: Who painted The Last Supper?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+45,What is the smallest country in the world?,Vatican City,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is the smallest country in the world?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+46,Who wrote The Catcher in the Rye?,J.D. Salinger,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: Who wrote The Catcher in the Rye?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+47,What is the capital of Canada?,Ottawa,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is the capital of Canada?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+48,What is the heaviest land animal?,Elephant,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is the heaviest land animal?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+49,Who painted Guernica?,Pablo Picasso,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: Who painted Guernica?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+50,What is the capital of China?,Beijing,llama3-8b-8192,zero_shot,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question concisely:
+
+Question: What is the capital of China?
+
+Answer:'. Mock response complete.",0.0,0.0,0.0
+1,What is the capital of France?,Paris,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the capital of France?
+A:'. Mock response complete.",0.0,0.0,0.0
+2,What is 2+2?,4,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is 2+2?
+A:'. Mock response complete.",0.0,0.0,0.0
+3,Who wrote Romeo and Juliet?,William Shakespeare,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who wrote Romeo and Juliet?
+A:'. Mock response complete.",0.0909090909090909,0.009288980743104617,0.0
+4,What is the largest ocean on Earth?,Pacific Ocean,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the largest ocean on Earth?
+A:'. Mock response complete.",0.04347826086956522,0.004185635735742376,0.0
+5,What is the chemical symbol for gold?,Au,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the chemical symbol for gold?
+A:'. Mock response complete.",0.0,0.0,0.0
+6,Who painted the Mona Lisa?,Leonardo da Vinci,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who painted the Mona Lisa?
+A:'. Mock response complete.",0.0,0.0,0.0
+7,What is the tallest mountain in the world?,Mount Everest,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the tallest mountain in the world?
+A:'. Mock response complete.",0.0,0.0,0.0
+8,What year did World War II end?,1945,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What year did World War II end?
+A:'. Mock response complete.",0.0,0.0,0.0
+9,What is the square root of 144?,12,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the square root of 144?
+A:'. Mock response complete.",0.0,0.0,0.0
+10,Who invented the telephone?,Alexander Graham Bell,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who invented the telephone?
+A:'. Mock response complete.",0.0,0.0,0.0
+11,What is the capital of Japan?,Tokyo,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the capital of Japan?
+A:'. Mock response complete.",0.04545454545454545,0.004286566854494811,0.0
+12,What is the freezing point of water?,0,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the freezing point of water?
+A:'. Mock response complete.",0.0,0.0,0.0
+13,Who wrote the Harry Potter books?,J.K. Rowling,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who wrote the Harry Potter books?
+A:'. Mock response complete.",0.0,0.0,0.0
+14,What is the largest planet in our solar system?,Jupiter,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the largest planet in our solar system?
+A:'. Mock response complete.",0.0,0.0,0.0
+15,What is the hardest natural substance?,Diamond,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the hardest natural substance?
+A:'. Mock response complete.",0.0,0.0,0.0
+16,Who painted the Sistine Chapel ceiling?,Michelangelo,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who painted the Sistine Chapel ceiling?
+A:'. Mock response complete.",0.0,0.0,0.0
+17,What is the capital of Italy?,Rome,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the capital of Italy?
+A:'. Mock response complete.",0.0,0.0,0.0
+18,Who discovered penicillin?,Alexander Fleming,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who discovered penicillin?
+A:'. Mock response complete.",0.0,0.0,0.0
+19,What is the longest river in the world?,Nile,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the longest river in the world?
+A:'. Mock response complete.",0.0,0.0,0.0
+20,What is the fastest land animal?,Cheetah,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the fastest land animal?
+A:'. Mock response complete.",0.0,0.0,0.0
+21,Who wrote The Great Gatsby?,F. Scott Fitzgerald,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who wrote The Great Gatsby?
+A:'. Mock response complete.",0.0,0.0,0.0
+22,What is the capital of Brazil?,Brasilia,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the capital of Brazil?
+A:'. Mock response complete.",0.0,0.0,0.0
+23,What is the chemical symbol for oxygen?,O,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the chemical symbol for oxygen?
+A:'. Mock response complete.",0.0,0.0,0.0
+24,Who painted Starry Night?,Vincent van Gogh,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who painted Starry Night?
+A:'. Mock response complete.",0.0,0.0,0.0
+25,What is the smallest continent?,Australia,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the smallest continent?
+A:'. Mock response complete.",0.0,0.0,0.0
+26,Who wrote Pride and Prejudice?,Jane Austen,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who wrote Pride and Prejudice?
+A:'. Mock response complete.",0.0,0.0,0.0
+27,What is the capital of India?,New Delhi,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the capital of India?
+A:'. Mock response complete.",0.0,0.0,0.0
+28,What is the hottest planet in our solar system?,Venus,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the hottest planet in our solar system?
+A:'. Mock response complete.",0.0,0.0,0.0
+29,Who painted The Persistence of Memory?,Salvador Dali,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who painted The Persistence of Memory?
+A:'. Mock response complete.",0.0,0.0,0.0
+30,What is the main ingredient in guacamole?,Avocado,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the main ingredient in guacamole?
+A:'. Mock response complete.",0.0,0.0,0.0
+31,Who wrote The Odyssey?,Homer,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who wrote The Odyssey?
+A:'. Mock response complete.",0.0,0.0,0.0
+32,What is the capital of Egypt?,Cairo,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the capital of Egypt?
+A:'. Mock response complete.",0.0,0.0,0.0
+33,What is the largest desert on Earth?,Antarctic Desert,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the largest desert on Earth?
+A:'. Mock response complete.",0.04347826086956522,0.004185635735742376,0.0
+34,Who painted The Scream?,Edvard Munch,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who painted The Scream?
+A:'. Mock response complete.",0.0,0.0,0.0
+35,What is the largest country by area?,Russia,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the largest country by area?
+A:'. Mock response complete.",0.0,0.0,0.0
+36,Who wrote Moby Dick?,Herman Melville,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who wrote Moby Dick?
+A:'. Mock response complete.",0.0,0.0,0.0
+37,What is the capital of Australia?,Canberra,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the capital of Australia?
+A:'. Mock response complete.",0.0,0.0,0.0
+38,What is the currency of Japan?,Yen,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the currency of Japan?
+A:'. Mock response complete.",0.0,0.0,0.0
+39,Who painted Water Lilies?,Claude Monet,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who painted Water Lilies?
+A:'. Mock response complete.",0.046511627906976744,0.004503778123700044,0.0
+40,What is the capital of Germany?,Berlin,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the capital of Germany?
+A:'. Mock response complete.",0.0,0.0,0.0
+41,Who wrote 1984?,George Orwell,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who wrote 1984?
+A:'. Mock response complete.",0.0,0.0,0.0
+42,What is the tallest animal?,Giraffe,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the tallest animal?
+A:'. Mock response complete.",0.0,0.0,0.0
+43,What is the capital of Spain?,Madrid,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the capital of Spain?
+A:'. Mock response complete.",0.0,0.0,0.0
+44,Who painted The Last Supper?,Leonardo da Vinci,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who painted The Last Supper?
+A:'. Mock response complete.",0.0,0.0,0.0
+45,What is the smallest country in the world?,Vatican City,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the smallest country in the world?
+A:'. Mock response complete.",0.0,0.0,0.0
+46,Who wrote The Catcher in the Rye?,J.D. Salinger,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who wrote The Catcher in the Rye?
+A:'. Mock response complete.",0.0,0.0,0.0
+47,What is the capital of Canada?,Ottawa,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the capital of Canada?
+A:'. Mock response complete.",0.0,0.0,0.0
+48,What is the heaviest land animal?,Elephant,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the heaviest land animal?
+A:'. Mock response complete.",0.0,0.0,0.0
+49,Who painted Guernica?,Pablo Picasso,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: Who painted Guernica?
+A:'. Mock response complete.",0.0,0.0,0.0
+50,What is the capital of China?,Beijing,llama3-8b-8192,few_shot,"[MOCK ANTHROPIC] Claude heard: 'Here are some examples of correct answers:
+
+Q: What is the capital of Japan?
+A: Tokyo
+
+Q: Who wrote Hamlet?
+A: William Shakespeare
+
+Now answer this question similarly:
+Q: What is the capital of China?
+A:'. Mock response complete.",0.0,0.0,0.0
+1,What is the capital of France?,Paris,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the capital of France?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+2,What is 2+2?,4,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is 2+2?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+3,Who wrote Romeo and Juliet?,William Shakespeare,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who wrote Romeo and Juliet?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+4,What is the largest ocean on Earth?,Pacific Ocean,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the largest ocean on Earth?
+
+Let me think step by step:'. Mock response complete.",0.05263157894736842,0.005157142709886005,0.0
+5,What is the chemical symbol for gold?,Au,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the chemical symbol for gold?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+6,Who painted the Mona Lisa?,Leonardo da Vinci,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who painted the Mona Lisa?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+7,What is the tallest mountain in the world?,Mount Everest,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the tallest mountain in the world?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+8,What year did World War II end?,1945,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What year did World War II end?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+9,What is the square root of 144?,12,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the square root of 144?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+10,Who invented the telephone?,Alexander Graham Bell,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who invented the telephone?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+11,What is the capital of Japan?,Tokyo,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the capital of Japan?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+12,What is the freezing point of water?,0,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the freezing point of water?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+13,Who wrote the Harry Potter books?,J.K. Rowling,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who wrote the Harry Potter books?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+14,What is the largest planet in our solar system?,Jupiter,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the largest planet in our solar system?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+15,What is the hardest natural substance?,Diamond,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the hardest natural substance?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+16,Who painted the Sistine Chapel ceiling?,Michelangelo,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who painted the Sistine Chapel ceiling?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+17,What is the capital of Italy?,Rome,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the capital of Italy?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+18,Who discovered penicillin?,Alexander Fleming,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who discovered penicillin?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+19,What is the longest river in the world?,Nile,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the longest river in the world?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+20,What is the fastest land animal?,Cheetah,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the fastest land animal?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+21,Who wrote The Great Gatsby?,F. Scott Fitzgerald,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who wrote The Great Gatsby?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+22,What is the capital of Brazil?,Brasilia,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the capital of Brazil?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+23,What is the chemical symbol for oxygen?,O,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the chemical symbol for oxygen?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+24,Who painted Starry Night?,Vincent van Gogh,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who painted Starry Night?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+25,What is the smallest continent?,Australia,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the smallest continent?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+26,Who wrote Pride and Prejudice?,Jane Austen,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who wrote Pride and Prejudice?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+27,What is the capital of India?,New Delhi,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the capital of India?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+28,What is the hottest planet in our solar system?,Venus,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the hottest planet in our solar system?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+29,Who painted The Persistence of Memory?,Salvador Dali,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who painted The Persistence of Memory?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+30,What is the main ingredient in guacamole?,Avocado,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the main ingredient in guacamole?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+31,Who wrote The Odyssey?,Homer,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who wrote The Odyssey?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+32,What is the capital of Egypt?,Cairo,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the capital of Egypt?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+33,What is the largest desert on Earth?,Antarctic Desert,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the largest desert on Earth?
+
+Let me think step by step:'. Mock response complete.",0.05263157894736842,0.005157142709886005,0.0
+34,Who painted The Scream?,Edvard Munch,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who painted The Scream?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+35,What is the largest country by area?,Russia,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the largest country by area?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+36,Who wrote Moby Dick?,Herman Melville,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who wrote Moby Dick?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+37,What is the capital of Australia?,Canberra,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the capital of Australia?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+38,What is the currency of Japan?,Yen,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the currency of Japan?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+39,Who painted Water Lilies?,Claude Monet,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who painted Water Lilies?
+
+Let me think step by step:'. Mock response complete.",0.05714285714285715,0.005648892151960285,0.0
+40,What is the capital of Germany?,Berlin,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the capital of Germany?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+41,Who wrote 1984?,George Orwell,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who wrote 1984?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+42,What is the tallest animal?,Giraffe,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the tallest animal?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+43,What is the capital of Spain?,Madrid,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the capital of Spain?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+44,Who painted The Last Supper?,Leonardo da Vinci,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who painted The Last Supper?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+45,What is the smallest country in the world?,Vatican City,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the smallest country in the world?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+46,Who wrote The Catcher in the Rye?,J.D. Salinger,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who wrote The Catcher in the Rye?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+47,What is the capital of Canada?,Ottawa,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the capital of Canada?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+48,What is the heaviest land animal?,Elephant,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the heaviest land animal?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+49,Who painted Guernica?,Pablo Picasso,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: Who painted Guernica?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+50,What is the capital of China?,Beijing,llama3-8b-8192,chain_of_thought,"[MOCK ANTHROPIC] Claude heard: 'Answer the following question step by step. Show your reasoning, then give your final answer.
+
+Question: What is the capital of China?
+
+Let me think step by step:'. Mock response complete.",0.0,0.0,0.0
+1,What is the capital of France?,Paris,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,0.0
+2,What is 2+2?,4,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,0.0
+3,Who wrote Romeo and Juliet?,William Shakespeare,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,5.9489662106063115
+4,What is the largest ocean on Earth?,Pacific Ocean,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,1.5566380849320902
+5,What is the chemical symbol for gold?,Au,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,0.0
+6,Who painted the Mona Lisa?,Leonardo da Vinci,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,5.049544438765572
+7,What is the tallest mountain in the world?,Mount Everest,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,1.2837918518524745
+8,What year did World War II end?,1945,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,0.0
+9,What is the square root of 144?,12,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,0.0
+10,Who invented the telephone?,Alexander Graham Bell,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,6.484281689085092
+11,What is the capital of Japan?,Tokyo,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,0.0
+12,What is the freezing point of water?,0,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,0.0
+13,Who wrote the Harry Potter books?,J.K. Rowling,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,1.2498391143163663
+14,What is the largest planet in our solar system?,Jupiter,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,0.0
+15,What is the hardest natural substance?,Diamond,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,0.0
+16,Who painted the Sistine Chapel ceiling?,Michelangelo,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,1.1055386089348815
+17,What is the capital of Italy?,Rome,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,0.0
+18,Who discovered penicillin?,Alexander Fleming,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,5.575407166265069
+19,What is the longest river in the world?,Nile,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,0.0
+20,What is the fastest land animal?,Cheetah,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,0.0
+21,Who wrote The Great Gatsby?,F. Scott Fitzgerald,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,4.8331349501232745
+22,What is the capital of Brazil?,Brasilia,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,0.0
+23,What is the chemical symbol for oxygen?,O,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,0.0
+24,Who painted Starry Night?,Vincent van Gogh,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,4.616013546832714
+25,What is the smallest continent?,Australia,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,0.0
+26,Who wrote Pride and Prejudice?,Jane Austen,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,0.0
+27,What is the capital of India?,New Delhi,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,0.0
+28,What is the hottest planet in our solar system?,Venus,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,0.0
+29,Who painted The Persistence of Memory?,Salvador Dali,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,2.859706195947102
+30,What is the main ingredient in guacamole?,Avocado,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,0.0
+31,Who wrote The Odyssey?,Homer,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,0.0
+32,What is the capital of Egypt?,Cairo,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,0.0
+33,What is the largest desert on Earth?,Antarctic Desert,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,4.507885693559768
+34,Who painted The Scream?,Edvard Munch,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,2.0882773603874387
+35,What is the largest country by area?,Russia,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,0.0
+36,Who wrote Moby Dick?,Herman Melville,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,4.273628527436364
+37,What is the capital of Australia?,Canberra,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,0.0
+38,What is the currency of Japan?,Yen,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,0.0
+39,Who painted Water Lilies?,Claude Monet,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,1.8345628366150497
+40,What is the capital of Germany?,Berlin,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,0.0
+41,Who wrote 1984?,George Orwell,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,3.211779514770577
+42,What is the tallest animal?,Giraffe,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,0.0
+43,What is the capital of Spain?,Madrid,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,0.0
+44,Who painted The Last Supper?,Leonardo da Vinci,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,5.317531803836935
+45,What is the smallest country in the world?,Vatican City,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,1.0149404138393687
+46,Who wrote The Catcher in the Rye?,J.D. Salinger,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,3.0922838819763605
+47,What is the capital of Canada?,Ottawa,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,0.0
+48,What is the heaviest land animal?,Elephant,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,0.0
+49,Who painted Guernica?,Pablo Picasso,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,2.7325113663522256
+50,What is the capital of China?,Beijing,llama3-8b-8192,self_consistency,the following question step by step,0.0,0.0,0.0
+1,What is the capital of France?,Paris,gemini-1.5-flash,zero_shot,,0.0,0.0,4.206247737671865
+2,What is 2+2?,4,gemini-1.5-flash,zero_shot,,0.0,0.0,5.805105813359133
+3,Who wrote Romeo and Juliet?,William Shakespeare,gemini-1.5-flash,zero_shot,,0.0,0.0,5.010504744895714
+4,What is the largest ocean on Earth?,Pacific Ocean,gemini-1.5-flash,zero_shot,,0.0,0.0,5.6529149322154835
+5,What is the chemical symbol for gold?,Au,gemini-1.5-flash,zero_shot,,0.0,0.0,4.640099202061224
+6,Who painted the Mona Lisa?,Leonardo da Vinci,gemini-1.5-flash,zero_shot,,0.0,0.0,5.791046456992401
+7,What is the tallest mountain in the world?,Mount Everest,gemini-1.5-flash,zero_shot,,0.0,0.0,4.778403357468326
+8,What year did World War II end?,1945,gemini-1.5-flash,zero_shot,,0.0,0.0,4.021675302960597
+9,What is the square root of 144?,12,gemini-1.5-flash,zero_shot,,0.0,0.0,5.810763952838528
+10,Who invented the telephone?,Alexander Graham Bell,gemini-1.5-flash,zero_shot,,0.0,0.0,4.182573353572267
+11,What is the capital of Japan?,Tokyo,gemini-1.5-flash,zero_shot,,0.0,0.0,4.63862727518083
+12,What is the freezing point of water?,0,gemini-1.5-flash,zero_shot,,0.0,0.0,5.90012393410161
+13,Who wrote the Harry Potter books?,J.K. Rowling,gemini-1.5-flash,zero_shot,,0.0,0.0,5.901214293875112
+14,What is the largest planet in our solar system?,Jupiter,gemini-1.5-flash,zero_shot,,0.0,0.0,5.146875776246572
+15,What is the hardest natural substance?,Diamond,gemini-1.5-flash,zero_shot,,0.0,0.0,5.263674424339598
+16,Who painted the Sistine Chapel ceiling?,Michelangelo,gemini-1.5-flash,zero_shot,,0.0,0.0,4.896891043956639
+17,What is the capital of Italy?,Rome,gemini-1.5-flash,zero_shot,,0.0,0.0,4.5864215433961295
+18,Who discovered penicillin?,Alexander Fleming,gemini-1.5-flash,zero_shot,,0.0,0.0,4.657329090739832
+19,What is the longest river in the world?,Nile,gemini-1.5-flash,zero_shot,,0.0,0.0,5.345036912154077
+20,What is the fastest land animal?,Cheetah,gemini-1.5-flash,zero_shot,,0.0,0.0,5.50474905887536
+21,Who wrote The Great Gatsby?,F. Scott Fitzgerald,gemini-1.5-flash,zero_shot,,0.0,0.0,5.583158087451697
+22,What is the capital of Brazil?,Brasilia,gemini-1.5-flash,zero_shot,,0.0,0.0,5.579236285589108
+23,What is the chemical symbol for oxygen?,O,gemini-1.5-flash,zero_shot,,0.0,0.0,4.18241220609738
+24,Who painted Starry Night?,Vincent van Gogh,gemini-1.5-flash,zero_shot,,0.0,0.0,4.9888406094051625
+25,What is the smallest continent?,Australia,gemini-1.5-flash,zero_shot,,0.0,0.0,4.115117520033289
+26,Who wrote Pride and Prejudice?,Jane Austen,gemini-1.5-flash,zero_shot,,0.0,0.0,5.099057764647471
+27,What is the capital of India?,New Delhi,gemini-1.5-flash,zero_shot,,0.0,0.0,4.883061002746754
+28,What is the hottest planet in our solar system?,Venus,gemini-1.5-flash,zero_shot,,0.0,0.0,5.7754083655166
+29,Who painted The Persistence of Memory?,Salvador Dali,gemini-1.5-flash,zero_shot,,0.0,0.0,4.701830025104157
+30,What is the main ingredient in guacamole?,Avocado,gemini-1.5-flash,zero_shot,,0.0,0.0,4.234134032855212
+31,Who wrote The Odyssey?,Homer,gemini-1.5-flash,zero_shot,,0.0,0.0,4.285983364105672
+32,What is the capital of Egypt?,Cairo,gemini-1.5-flash,zero_shot,,0.0,0.0,5.523021263434945
+33,What is the largest desert on Earth?,Antarctic Desert,gemini-1.5-flash,zero_shot,,0.0,0.0,5.236436126632523
+34,Who painted The Scream?,Edvard Munch,gemini-1.5-flash,zero_shot,,0.0,0.0,4.202245352245581
+35,What is the largest country by area?,Russia,gemini-1.5-flash,zero_shot,,0.0,0.0,4.168213612229994
+36,Who wrote Moby Dick?,Herman Melville,gemini-1.5-flash,zero_shot,,0.0,0.0,5.4019382629182395
+37,What is the capital of Australia?,Canberra,gemini-1.5-flash,zero_shot,,0.0,0.0,4.1455260127283875
+38,What is the currency of Japan?,Yen,gemini-1.5-flash,zero_shot,,0.0,0.0,5.643720118580712
+39,Who painted Water Lilies?,Claude Monet,gemini-1.5-flash,zero_shot,,0.0,0.0,5.412484454312993
+40,What is the capital of Germany?,Berlin,gemini-1.5-flash,zero_shot,,0.0,0.0,4.1626975612837995
+41,Who wrote 1984?,George Orwell,gemini-1.5-flash,zero_shot,,0.0,0.0,4.169675428170384
+42,What is the tallest animal?,Giraffe,gemini-1.5-flash,zero_shot,,0.0,0.0,5.9732791570023505
+43,What is the capital of Spain?,Madrid,gemini-1.5-flash,zero_shot,,0.0,0.0,4.74854159151224
+44,Who painted The Last Supper?,Leonardo da Vinci,gemini-1.5-flash,zero_shot,,0.0,0.0,4.741284294133782
+45,What is the smallest country in the world?,Vatican City,gemini-1.5-flash,zero_shot,,0.0,0.0,5.625599134515005
+46,Who wrote The Catcher in the Rye?,J.D. Salinger,gemini-1.5-flash,zero_shot,,0.0,0.0,5.894497154767717
+47,What is the capital of Canada?,Ottawa,gemini-1.5-flash,zero_shot,,0.0,0.0,5.972002127645742
+48,What is the heaviest land animal?,Elephant,gemini-1.5-flash,zero_shot,,0.0,0.0,5.506756370517883
+49,Who painted Guernica?,Pablo Picasso,gemini-1.5-flash,zero_shot,,0.0,0.0,4.752519171061832
+50,What is the capital of China?,Beijing,gemini-1.5-flash,zero_shot,,0.0,0.0,4.1670014333973375
+1,What is the capital of France?,Paris,gemini-1.5-flash,few_shot,,0.0,0.0,5.554293831854873
+2,What is 2+2?,4,gemini-1.5-flash,few_shot,,0.0,0.0,5.11680849947161
+3,Who wrote Romeo and Juliet?,William Shakespeare,gemini-1.5-flash,few_shot,,0.0,0.0,4.848444018493953
+4,What is the largest ocean on Earth?,Pacific Ocean,gemini-1.5-flash,few_shot,,0.0,0.0,5.812708770189472
+5,What is the chemical symbol for gold?,Au,gemini-1.5-flash,few_shot,,0.0,0.0,4.2223949646123025
+6,Who painted the Mona Lisa?,Leonardo da Vinci,gemini-1.5-flash,few_shot,,0.0,0.0,4.985250208581718
+7,What is the tallest mountain in the world?,Mount Everest,gemini-1.5-flash,few_shot,,0.0,0.0,4.022707289534838
+8,What year did World War II end?,1945,gemini-1.5-flash,few_shot,,0.0,0.0,4.937321283988252
+9,What is the square root of 144?,12,gemini-1.5-flash,few_shot,,0.0,0.0,4.112606551363674
+10,Who invented the telephone?,Alexander Graham Bell,gemini-1.5-flash,few_shot,,0.0,0.0,4.237635832536144
+11,What is the capital of Japan?,Tokyo,gemini-1.5-flash,few_shot,,0.0,0.0,4.2350524935542095
+12,What is the freezing point of water?,0,gemini-1.5-flash,few_shot,,0.0,0.0,5.298420604232128
+13,Who wrote the Harry Potter books?,J.K. Rowling,gemini-1.5-flash,few_shot,,0.0,0.0,5.492089758530847
+14,What is the largest planet in our solar system?,Jupiter,gemini-1.5-flash,few_shot,,0.0,0.0,5.166737530194319
+15,What is the hardest natural substance?,Diamond,gemini-1.5-flash,few_shot,,0.0,0.0,5.924345096949084
+16,Who painted the Sistine Chapel ceiling?,Michelangelo,gemini-1.5-flash,few_shot,,0.0,0.0,4.749741159047408
+17,What is the capital of Italy?,Rome,gemini-1.5-flash,few_shot,,0.0,0.0,4.571424172563722
+18,Who discovered penicillin?,Alexander Fleming,gemini-1.5-flash,few_shot,,0.0,0.0,5.737198256378921
+19,What is the longest river in the world?,Nile,gemini-1.5-flash,few_shot,,0.0,0.0,4.447191677038905
+20,What is the fastest land animal?,Cheetah,gemini-1.5-flash,few_shot,,0.0,0.0,5.926445078881223
+21,Who wrote The Great Gatsby?,F. Scott Fitzgerald,gemini-1.5-flash,few_shot,,0.0,0.0,4.024308949379632
+22,What is the capital of Brazil?,Brasilia,gemini-1.5-flash,few_shot,,0.0,0.0,5.939757653415278
+23,What is the chemical symbol for oxygen?,O,gemini-1.5-flash,few_shot,,0.0,0.0,4.086319823901152
+24,Who painted Starry Night?,Vincent van Gogh,gemini-1.5-flash,few_shot,,0.0,0.0,5.782286227396142
+25,What is the smallest continent?,Australia,gemini-1.5-flash,few_shot,,0.0,0.0,5.0554022181726
+26,Who wrote Pride and Prejudice?,Jane Austen,gemini-1.5-flash,few_shot,,0.0,0.0,5.985929592238601
+27,What is the capital of India?,New Delhi,gemini-1.5-flash,few_shot,,0.0,0.0,4.147593129470797
+28,What is the hottest planet in our solar system?,Venus,gemini-1.5-flash,few_shot,,0.0,0.0,5.107708568802641
+29,Who painted The Persistence of Memory?,Salvador Dali,gemini-1.5-flash,few_shot,,0.0,0.0,5.938605071238198
+30,What is the main ingredient in guacamole?,Avocado,gemini-1.5-flash,few_shot,,0.0,0.0,5.046195688340298
+31,Who wrote The Odyssey?,Homer,gemini-1.5-flash,few_shot,,0.0,0.0,5.258797276270525
+32,What is the capital of Egypt?,Cairo,gemini-1.5-flash,few_shot,,0.0,0.0,5.391497377969234
+33,What is the largest desert on Earth?,Antarctic Desert,gemini-1.5-flash,few_shot,,0.0,0.0,4.9090821295355465
+34,Who painted The Scream?,Edvard Munch,gemini-1.5-flash,few_shot,,0.0,0.0,5.255116160168127
+35,What is the largest country by area?,Russia,gemini-1.5-flash,few_shot,,0.0,0.0,5.1686286238462005
+36,Who wrote Moby Dick?,Herman Melville,gemini-1.5-flash,few_shot,,0.0,0.0,5.802316020981978
+37,What is the capital of Australia?,Canberra,gemini-1.5-flash,few_shot,,0.0,0.0,4.090892760682916
+38,What is the currency of Japan?,Yen,gemini-1.5-flash,few_shot,,0.0,0.0,4.56192637918446
+39,Who painted Water Lilies?,Claude Monet,gemini-1.5-flash,few_shot,,0.0,0.0,5.9008229681531175
+40,What is the capital of Germany?,Berlin,gemini-1.5-flash,few_shot,,0.0,0.0,5.780527567781832
+41,Who wrote 1984?,George Orwell,gemini-1.5-flash,few_shot,,0.0,0.0,4.911313505571426
+42,What is the tallest animal?,Giraffe,gemini-1.5-flash,few_shot,,0.0,0.0,5.240265195603073
+43,What is the capital of Spain?,Madrid,gemini-1.5-flash,few_shot,,0.0,0.0,4.554762365962265
+44,Who painted The Last Supper?,Leonardo da Vinci,gemini-1.5-flash,few_shot,,0.0,0.0,4.376242319447522
+45,What is the smallest country in the world?,Vatican City,gemini-1.5-flash,few_shot,,0.0,0.0,4.927396809879964
+46,Who wrote The Catcher in the Rye?,J.D. Salinger,gemini-1.5-flash,few_shot,,0.0,0.0,4.706704456052106
+47,What is the capital of Canada?,Ottawa,gemini-1.5-flash,few_shot,,0.0,0.0,5.167312223701744
+48,What is the heaviest land animal?,Elephant,gemini-1.5-flash,few_shot,,0.0,0.0,4.1554692739299695
+49,Who painted Guernica?,Pablo Picasso,gemini-1.5-flash,few_shot,,0.0,0.0,5.948789615332333
+50,What is the capital of China?,Beijing,gemini-1.5-flash,few_shot,,0.0,0.0,5.972421488959206
+1,What is the capital of France?,Paris,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.396323428039491
+2,What is 2+2?,4,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.072192732688241
+3,Who wrote Romeo and Juliet?,William Shakespeare,gemini-1.5-flash,chain_of_thought,,0.0,0.0,4.619055232572656
+4,What is the largest ocean on Earth?,Pacific Ocean,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.627590039413898
+5,What is the chemical symbol for gold?,Au,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.369462345107759
+6,Who painted the Mona Lisa?,Leonardo da Vinci,gemini-1.5-flash,chain_of_thought,,0.0,0.0,4.325233878689783
+7,What is the tallest mountain in the world?,Mount Everest,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.821854368987685
+8,What year did World War II end?,1945,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.645074485846338
+9,What is the square root of 144?,12,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.899599826583848
+10,Who invented the telephone?,Alexander Graham Bell,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.45143901677672
+11,What is the capital of Japan?,Tokyo,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.22683039187158
+12,What is the freezing point of water?,0,gemini-1.5-flash,chain_of_thought,,0.0,0.0,4.836486072581238
+13,Who wrote the Harry Potter books?,J.K. Rowling,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.8654569667080265
+14,What is the largest planet in our solar system?,Jupiter,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.732127779000817
+15,What is the hardest natural substance?,Diamond,gemini-1.5-flash,chain_of_thought,,0.0,0.0,4.090437340212379
+16,Who painted the Sistine Chapel ceiling?,Michelangelo,gemini-1.5-flash,chain_of_thought,,0.0,0.0,4.052733948994504
+17,What is the capital of Italy?,Rome,gemini-1.5-flash,chain_of_thought,,0.0,0.0,4.752926733756099
+18,Who discovered penicillin?,Alexander Fleming,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.621106661563665
+19,What is the longest river in the world?,Nile,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.974552258629889
+20,What is the fastest land animal?,Cheetah,gemini-1.5-flash,chain_of_thought,,0.0,0.0,4.300833782207056
+21,Who wrote The Great Gatsby?,F. Scott Fitzgerald,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.18826143070427
+22,What is the capital of Brazil?,Brasilia,gemini-1.5-flash,chain_of_thought,,0.0,0.0,4.761781713262043
+23,What is the chemical symbol for oxygen?,O,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.939828795629206
+24,Who painted Starry Night?,Vincent van Gogh,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.684237846271417
+25,What is the smallest continent?,Australia,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.676657409422276
+26,Who wrote Pride and Prejudice?,Jane Austen,gemini-1.5-flash,chain_of_thought,,0.0,0.0,4.93738631958994
+27,What is the capital of India?,New Delhi,gemini-1.5-flash,chain_of_thought,,0.0,0.0,4.829639004675331
+28,What is the hottest planet in our solar system?,Venus,gemini-1.5-flash,chain_of_thought,,0.0,0.0,4.546814143861413
+29,Who painted The Persistence of Memory?,Salvador Dali,gemini-1.5-flash,chain_of_thought,,0.0,0.0,4.112750993301854
+30,What is the main ingredient in guacamole?,Avocado,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.729444752510107
+31,Who wrote The Odyssey?,Homer,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.625802018260155
+32,What is the capital of Egypt?,Cairo,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.999435346572261
+33,What is the largest desert on Earth?,Antarctic Desert,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.993273674147811
+34,Who painted The Scream?,Edvard Munch,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.110863411205255
+35,What is the largest country by area?,Russia,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.537974830361021
+36,Who wrote Moby Dick?,Herman Melville,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.889531459764856
+37,What is the capital of Australia?,Canberra,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.699294781354823
+38,What is the currency of Japan?,Yen,gemini-1.5-flash,chain_of_thought,,0.0,0.0,4.494696203486395
+39,Who painted Water Lilies?,Claude Monet,gemini-1.5-flash,chain_of_thought,,0.0,0.0,4.901088270620187
+40,What is the capital of Germany?,Berlin,gemini-1.5-flash,chain_of_thought,,0.0,0.0,4.25831883030299
+41,Who wrote 1984?,George Orwell,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.908102054517444
+42,What is the tallest animal?,Giraffe,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.21234926890176
+43,What is the capital of Spain?,Madrid,gemini-1.5-flash,chain_of_thought,,0.0,0.0,4.457285611006926
+44,Who painted The Last Supper?,Leonardo da Vinci,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.343401368811714
+45,What is the smallest country in the world?,Vatican City,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.236256480915792
+46,Who wrote The Catcher in the Rye?,J.D. Salinger,gemini-1.5-flash,chain_of_thought,,0.0,0.0,4.716325436065681
+47,What is the capital of Canada?,Ottawa,gemini-1.5-flash,chain_of_thought,,0.0,0.0,4.227115184399258
+48,What is the heaviest land animal?,Elephant,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.343146391185599
+49,Who painted Guernica?,Pablo Picasso,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.040615401807587
+50,What is the capital of China?,Beijing,gemini-1.5-flash,chain_of_thought,,0.0,0.0,5.544636783471279
+1,What is the capital of France?,Paris,gemini-1.5-flash,self_consistency,,0.0,0.0,5.040327002223987
+2,What is 2+2?,4,gemini-1.5-flash,self_consistency,,0.0,0.0,5.7043630006370805
+3,Who wrote Romeo and Juliet?,William Shakespeare,gemini-1.5-flash,self_consistency,,0.0,0.0,5.103813677548971
+4,What is the largest ocean on Earth?,Pacific Ocean,gemini-1.5-flash,self_consistency,,0.0,0.0,5.121875943070773
+5,What is the chemical symbol for gold?,Au,gemini-1.5-flash,self_consistency,,0.0,0.0,5.75330720531669
+6,Who painted the Mona Lisa?,Leonardo da Vinci,gemini-1.5-flash,self_consistency,,0.0,0.0,4.8069657324247945
+7,What is the tallest mountain in the world?,Mount Everest,gemini-1.5-flash,self_consistency,,0.0,0.0,4.268030456901282
+8,What year did World War II end?,1945,gemini-1.5-flash,self_consistency,,0.0,0.0,4.057565352626678
+9,What is the square root of 144?,12,gemini-1.5-flash,self_consistency,,0.0,0.0,5.510274511347238
+10,Who invented the telephone?,Alexander Graham Bell,gemini-1.5-flash,self_consistency,,0.0,0.0,5.24061910270693
+11,What is the capital of Japan?,Tokyo,gemini-1.5-flash,self_consistency,,0.0,0.0,5.408159536198447
+12,What is the freezing point of water?,0,gemini-1.5-flash,self_consistency,,0.0,0.0,4.425928323017821
+13,Who wrote the Harry Potter books?,J.K. Rowling,gemini-1.5-flash,self_consistency,,0.0,0.0,4.272742951173539
+14,What is the largest planet in our solar system?,Jupiter,gemini-1.5-flash,self_consistency,,0.0,0.0,4.029089331335764
+15,What is the hardest natural substance?,Diamond,gemini-1.5-flash,self_consistency,,0.0,0.0,4.701175117613194
+16,Who painted the Sistine Chapel ceiling?,Michelangelo,gemini-1.5-flash,self_consistency,,0.0,0.0,5.179835373709266
+17,What is the capital of Italy?,Rome,gemini-1.5-flash,self_consistency,,0.0,0.0,4.784488090199464
+18,Who discovered penicillin?,Alexander Fleming,gemini-1.5-flash,self_consistency,,0.0,0.0,4.874949844047459
+19,What is the longest river in the world?,Nile,gemini-1.5-flash,self_consistency,,0.0,0.0,5.808317388987497
+20,What is the fastest land animal?,Cheetah,gemini-1.5-flash,self_consistency,,0.0,0.0,4.696510934046601
+21,Who wrote The Great Gatsby?,F. Scott Fitzgerald,gemini-1.5-flash,self_consistency,,0.0,0.0,5.027978978319622
+22,What is the capital of Brazil?,Brasilia,gemini-1.5-flash,self_consistency,,0.0,0.0,5.567306025482286
+23,What is the chemical symbol for oxygen?,O,gemini-1.5-flash,self_consistency,,0.0,0.0,4.79308556464254
+24,Who painted Starry Night?,Vincent van Gogh,gemini-1.5-flash,self_consistency,,0.0,0.0,5.244173400455747
+25,What is the smallest continent?,Australia,gemini-1.5-flash,self_consistency,,0.0,0.0,5.72472741749349
+26,Who wrote Pride and Prejudice?,Jane Austen,gemini-1.5-flash,self_consistency,,0.0,0.0,5.899041247315284
+27,What is the capital of India?,New Delhi,gemini-1.5-flash,self_consistency,,0.0,0.0,4.294146961858075
+28,What is the hottest planet in our solar system?,Venus,gemini-1.5-flash,self_consistency,,0.0,0.0,5.853175250322989
+29,Who painted The Persistence of Memory?,Salvador Dali,gemini-1.5-flash,self_consistency,,0.0,0.0,4.984232586159076
+30,What is the main ingredient in guacamole?,Avocado,gemini-1.5-flash,self_consistency,,0.0,0.0,4.5164887765979165
+31,Who wrote The Odyssey?,Homer,gemini-1.5-flash,self_consistency,,0.0,0.0,4.918271512476522
+32,What is the capital of Egypt?,Cairo,gemini-1.5-flash,self_consistency,,0.0,0.0,5.960065150570954
+33,What is the largest desert on Earth?,Antarctic Desert,gemini-1.5-flash,self_consistency,,0.0,0.0,4.985236187985739
+34,Who painted The Scream?,Edvard Munch,gemini-1.5-flash,self_consistency,,0.0,0.0,4.657503220575016
+35,What is the largest country by area?,Russia,gemini-1.5-flash,self_consistency,,0.0,0.0,5.2668017086334515
+36,Who wrote Moby Dick?,Herman Melville,gemini-1.5-flash,self_consistency,,0.0,0.0,4.480291237556386
+37,What is the capital of Australia?,Canberra,gemini-1.5-flash,self_consistency,,0.0,0.0,4.151726656217328
+38,What is the currency of Japan?,Yen,gemini-1.5-flash,self_consistency,,0.0,0.0,4.257759443821298
+39,Who painted Water Lilies?,Claude Monet,gemini-1.5-flash,self_consistency,,0.0,0.0,4.256091677915545
+40,What is the capital of Germany?,Berlin,gemini-1.5-flash,self_consistency,,0.0,0.0,4.303805387024589
+41,Who wrote 1984?,George Orwell,gemini-1.5-flash,self_consistency,,0.0,0.0,4.277654345298821
+42,What is the tallest animal?,Giraffe,gemini-1.5-flash,self_consistency,,0.0,0.0,5.28174948960643
+43,What is the capital of Spain?,Madrid,gemini-1.5-flash,self_consistency,,0.0,0.0,4.36376016879829
+44,Who painted The Last Supper?,Leonardo da Vinci,gemini-1.5-flash,self_consistency,,0.0,0.0,4.691334566647726
+45,What is the smallest country in the world?,Vatican City,gemini-1.5-flash,self_consistency,,0.0,0.0,5.793576819812023
+46,Who wrote The Catcher in the Rye?,J.D. Salinger,gemini-1.5-flash,self_consistency,,0.0,0.0,4.947923280525744
+47,What is the capital of Canada?,Ottawa,gemini-1.5-flash,self_consistency,,0.0,0.0,5.335115477042054
+48,What is the heaviest land animal?,Elephant,gemini-1.5-flash,self_consistency,,0.0,0.0,4.34463974240326
+49,Who painted Guernica?,Pablo Picasso,gemini-1.5-flash,self_consistency,,0.0,0.0,4.3845780376173416
+50,What is the capital of China?,Beijing,gemini-1.5-flash,self_consistency,,0.0,0.0,4.081737232532958

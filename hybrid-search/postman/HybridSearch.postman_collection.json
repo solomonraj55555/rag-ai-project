@@ -1,0 +1,28 @@
+﻿{
+  "info": {
+    "name": "Hybrid Search Microservice",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    { "name": "1. Basic search 'neural networks'", "request": { "method": "POST", "header": [], "body": { "mode": "raw", "raw": "{\"query\": \"neural networks\"}", "options": { "raw": { "language": "json" } } }, "url": { "raw": "http://localhost:8000/search", "host": ["localhost"], "port": "8000", "path": ["search"] } } },
+    { "name": "2. Search 'FAISS' top_k=5", "request": { "method": "POST", "body": { "mode": "raw", "raw": "{\"query\": \"FAISS\", \"top_k\": 5}" }, "url": { "raw": "http://localhost:8000/search", "host": ["localhost"], "port": "8000", "path": ["search"] } } },
+    { "name": "3. Search 'BM25 algorithm'", "request": { "method": "POST", "body": { "mode": "raw", "raw": "{\"query\": \"BM25 algorithm\"}" }, "url": { "raw": "http://localhost:8000/search", "host": ["localhost"], "port": "8000", "path": ["search"] } } },
+    { "name": "4. Search 'graph database Neo4j'", "request": { "method": "POST", "body": { "mode": "raw", "raw": "{\"query\": \"graph database Neo4j\"}" }, "url": { "raw": "http://localhost:8000/search", "host": ["localhost"], "port": "8000", "path": ["search"] } } },
+    { "name": "5. Search 'Docker containers'", "request": { "method": "POST", "body": { "mode": "raw", "raw": "{\"query\": \"Docker containers\"}" }, "url": { "raw": "http://localhost:8000/search", "host": ["localhost"], "port": "8000", "path": ["search"] } } },
+    { "name": "6. Search 'cross encoder reranking'", "request": { "method": "POST", "body": { "mode": "raw", "raw": "{\"query\": \"cross encoder reranking\"}" }, "url": { "raw": "http://localhost:8000/search", "host": ["localhost"], "port": "8000", "path": ["search"] } } },
+    { "name": "7. Search 'FastAPI performance'", "request": { "method": "POST", "body": { "mode": "raw", "raw": "{\"query\": \"FastAPI performance\"}" }, "url": { "raw": "http://localhost:8000/search", "host": ["localhost"], "port": "8000", "path": ["search"] } } },
+    { "name": "8. Search 'machine learning'", "request": { "method": "POST", "body": { "mode": "raw", "raw": "{\"query\": \"machine learning\"}" }, "url": { "raw": "http://localhost:8000/search", "host": ["localhost"], "port": "8000", "path": ["search"] } } },
+    { "name": "9. Search 'similarity search FAISS'", "request": { "method": "POST", "body": { "mode": "raw", "raw": "{\"query\": \"similarity search FAISS\"}" }, "url": { "raw": "http://localhost:8000/search", "host": ["localhost"], "port": "8000", "path": ["search"] } } },
+    { "name": "10. Search 'Cypher queries'", "request": { "method": "POST", "body": { "mode": "raw", "raw": "{\"query\": \"Cypher queries\"}" }, "url": { "raw": "http://localhost:8000/search", "host": ["localhost"], "port": "8000", "path": ["search"] } } },
+    { "name": "11. Search 'hybrid search systems'", "request": { "method": "POST", "body": { "mode": "raw", "raw": "{\"query\": \"hybrid search systems\"}" }, "url": { "raw": "http://localhost:8000/search", "host": ["localhost"], "port": "8000", "path": ["search"] } } },
+    { "name": "12. Search 'RRF fusion'", "request": { "method": "POST", "body": { "mode": "raw", "raw": "{\"query\": \"RRF fusion\"}" }, "url": { "raw": "http://localhost:8000/search", "host": ["localhost"], "port": "8000", "path": ["search"] } } },
+    { "name": "13. Search 'neural network layers'", "request": { "method": "POST", "body": { "mode": "raw", "raw": "{\"query\": \"neural network layers\"}" }, "url": { "raw": "http://localhost:8000/search", "host": ["localhost"], "port": "8000", "path": ["search"] } } },
+    { "name": "14. Search 'AI subfields'", "request": { "method": "POST", "body": { "mode": "raw", "raw": "{\"query\": \"AI subfields\"}" }, "url": { "raw": "http://localhost:8000/search", "host": ["localhost"], "port": "8000", "path": ["search"] } } },
+    { "name": "15. Search with top_k=3", "request": { "method": "POST", "body": { "mode": "raw", "raw": "{\"query\": \"search relevance\", \"top_k\": 3}" }, "url": { "raw": "http://localhost:8000/search", "host": ["localhost"], "port": "8000", "path": ["search"] } } },
+    { "name": "16. Search with custom weights", "request": { "method": "POST", "body": { "mode": "raw", "raw": "{\"query\": \"docker microservices\", \"weights\": {\"dense\":0.6,\"sparse\":0.2,\"graph\":0.2}}" }, "url": { "raw": "http://localhost:8000/search", "host": ["localhost"], "port": "8000", "path": ["search"] } } },
+    { "name": "17. Empty query", "request": { "method": "POST", "body": { "mode": "raw", "raw": "{\"query\": \"\"}" }, "url": { "raw": "http://localhost:8000/search", "host": ["localhost"], "port": "8000", "path": ["search"] } } },
+    { "name": "18. Special characters query 'AI & ML!'", "request": { "method": "POST", "body": { "mode": "raw", "raw": "{\"query\": \"AI & ML!\"}" }, "url": { "raw": "http://localhost:8000/search", "host": ["localhost"], "port": "8000", "path": ["search"] } } },
+    { "name": "19. Very long query", "request": { "method": "POST", "body": { "mode": "raw", "raw": "{\"query\": \"This is a very long query that tests how the system handles many words and should still return relevant results\"}" }, "url": { "raw": "http://localhost:8000/search", "host": ["localhost"], "port": "8000", "path": ["search"] } } },
+    { "name": "20. Non-existent word", "request": { "method": "POST", "body": { "mode": "raw", "raw": "{\"query\": \"xyzabc123\"}" }, "url": { "raw": "http://localhost:8000/search", "host": ["localhost"], "port": "8000", "path": ["search"] } } }
+  ]
+}

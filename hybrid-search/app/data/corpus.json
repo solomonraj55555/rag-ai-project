@@ -1,0 +1,12 @@
+﻿[
+    {"id": "doc1", "title": "Introduction to AI", "text": "Artificial intelligence is transforming the world. Machine learning and deep learning are key subfields."},
+    {"id": "doc2", "title": "Neural Networks Explained", "text": "Neural networks consist of layers of neurons. They are used for classification and regression tasks."},
+    {"id": "doc3", "title": "BM25 Algorithm for Search", "text": "BM25 is a ranking function used by search engines to estimate relevance of documents to a query."},
+    {"id": "doc4", "title": "FAISS: Efficient Similarity Search", "text": "FAISS is a library for fast nearest neighbor search in high-dimensional spaces."},
+    {"id": "doc5", "title": "Neo4j Graph Database", "text": "Neo4j is a graph database that uses Cypher queries to traverse relationships."},
+    {"id": "doc6", "title": "Cross-Encoders for Reranking", "text": "Cross-encoders jointly process query and document to compute a relevance score."},
+    {"id": "doc7", "title": "Reciprocal Rank Fusion", "text": "RRF combines multiple result lists by summing inverse ranks."},
+    {"id": "doc8", "title": "Docker for Microservices", "text": "Docker containers provide isolated environments for microservices."},
+    {"id": "doc9", "title": "FastAPI Performance", "text": "FastAPI is a modern Python web framework with high performance."},
+    {"id": "doc10", "title": "Hybrid Search Systems", "text": "Hybrid search combines dense, sparse, and graph signals for better relevance."}
+]
